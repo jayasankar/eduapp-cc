@@ -1,0 +1,12 @@
+/* App container */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Root element styling */
+#root {
+  margin: 0;
+  padding: 0;
+}
